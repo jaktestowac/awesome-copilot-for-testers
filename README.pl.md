@@ -14,6 +14,9 @@ Zasoby te pomogą Ci dostosować Copilota do Twoich specyficznych potrzeb, wytyc
 > Ten projekt jest mocno inspirowany [Awesome GitHub Copilot](https://github.com/github/awesome-copilot) - starannie dobraną listą zasobów do efektywnego wykorzystania GitHub Copilota.
 > Dostosowaliśmy strukturę i zawartość, aby skupić się konkretnie na testowaniu i inżynierii jakości, dostarczając dostosowane zasoby dla tej dziedziny.
 
+> [!TIP]
+> Korzystasz też z Claude Code albo OpenAI Codex? Zajrzyj do [Awesome Agents for Quality](https://github.com/jaktestowac/awesome-agents-for-quality): skille, agenty, reguły i hooki do testowania i inżynierii jakości, które działają z GitHub Copilotem, Claude Code i OpenAI Codex.
+
 Spis Treści
 
 - [🎯 Funkcje Dostosowywania GitHub Copilota](#-funkcje-dostosowywania-github-copilota)

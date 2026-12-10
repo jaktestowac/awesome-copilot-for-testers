@@ -14,6 +14,9 @@ It is designed to help testers, developers, and quality engineers leverage AI to
 > This project is heavily inspired by [Awesome GitHub Copilot](https://github.com/github/awesome-copilot) - a curated list of resources for using GitHub Copilot effectively.
 > We have adapted the structure and content to focus specifically on testing and quality engineering, providing tailored resources for this domain.
 
+> [!TIP]
+> Using Claude Code or OpenAI Codex as well? Check out [Awesome Agents for Quality](https://github.com/jaktestowac/awesome-agents-for-quality): skills, agents, rules and hooks for testing and quality engineering that work with GitHub Copilot, Claude Code and OpenAI Codex.
+
 Table of Contents
 
 - [🎯 GitHub Copilot Customization Features](#-github-copilot-customization-features)
